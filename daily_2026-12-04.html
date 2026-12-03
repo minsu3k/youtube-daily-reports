@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>정가거부 혜택 2026-12-04</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#F4F5F7;--surface:#FFFFFF;--surface2:#F1F3F6;--ink:#14161B;--muted:#5D636E;--line:#E1E4E9;
+  --band:#121418;--band-ink:#F5F6F8;--band-muted:#A3A9B3;
+  --tag:#FFD60A;--tag-ink:#14161B;--hot:#EE3B2B;--cafe:#0B9A4A;
+  --live:#0E8748;--live-bg:#E2F4E9;--soon:#E0321A;--soon-bg:#FDE6E1;--next:#2559C9;--next-bg:#E3EBFB;--done:#858C96;--done-bg:#ECEEF1;
+  --link:#2559C9;--link-bg:#E3EBFB;--deal-bg:#FFF3B8;--deal-ink:#14161B;
+  --display:"Black Han Sans","IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --body:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0E1014;--surface:#181B21;--surface2:#20242B;--ink:#ECEEF2;--muted:#9AA1AC;--line:#262A32;
+  --band:#08090B;--live:#43C783;--live-bg:#14291D;--soon:#FF5F45;--soon-bg:#35170F;--next:#7AA2FF;--next-bg:#16213A;--done:#737A85;--done-bg:#20242B;
+  --link:#7AA2FF;--link-bg:#16213A;--deal-bg:#3A3208;--deal-ink:#FFD60A;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.in{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--tag);outline-offset:2px}
+/* 하이퍼링크는 항상 밑줄 + 호버 시 배경 강조 */
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--link) 45%,transparent);transition:background .12s,text-decoration-color .12s}
+a:hover{background:var(--link-bg);text-decoration-thickness:2px;text-decoration-color:var(--link);border-radius:3px}
+
+/* 채널 밴드 */
+.band{background:var(--band);color:var(--band-ink)}
+.band .in{padding-block:22px 20px;display:flex;flex-direction:column;gap:14px}
+.kicker{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.01em}
+.kicker i{width:24px;height:17px;border-radius:5px;background:var(--tag);position:relative;flex:none}
+.kicker i::after{content:"";position:absolute;left:9px;top:4.5px;border-left:7px solid var(--tag-ink);border-top:4px solid transparent;border-bottom:4px solid transparent}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(30px,7vw,44px);line-height:1.08;margin:0;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--tag)}
+.sub{margin:0;color:var(--band-muted);font-size:14px}
+.stats{font-size:13px;color:var(--band-muted);font-variant-numeric:tabular-nums}
+.stats b{color:var(--band-ink);font-weight:700}
+.toplinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px}
+@media(max-width:640px){.toplinks{grid-template-columns:1fr 1fr}}
+.tl{display:flex;flex-direction:column;gap:4px;min-width:0;background:#fff;color:#14161B;border-radius:12px;padding:12px 14px;text-decoration:none;transition:transform .12s,box-shadow .12s}
+.tl:hover{background:#fff;transform:translateY(-2px);box-shadow:0 6px 18px #0006;text-decoration:none}
+.tl b.t{font-family:var(--display);font-weight:400;font-size:17px;line-height:1.2}
+.tl small{color:#5D636E;font-size:12px}
+.tl .lb{align-self:flex-start;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:#fff;padding:1px 7px;border-radius:4px}
+.tl .lb.hot{background:var(--hot)}.tl .lb.cafe{background:var(--cafe)}.tl .lb.all{background:#14161B}
+
+/* 도구줄 */
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding-block:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.gl{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--muted);margin-right:-4px}
+.pill{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:5px 12px;border-radius:99px;cursor:pointer;font-size:13px;font-weight:500}
+.pill.on{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:700}
+.pill:hover{border-color:var(--ink)}
+input[type=search]{flex:1 1 180px;min-width:0;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-size:14px}
+details.opts{flex:1 0 100%}
+details.opts>summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--muted);list-style:none;display:inline-block}
+details.opts>summary::-webkit-details-marker{display:none}
+.optgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding:10px 0 4px}
+.optgrid h3{margin:0 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+label.chk{display:flex;gap:8px;align-items:center;font-size:14px;padding:1px 0;cursor:pointer}
+label.chk input{accent-color:var(--ink)}
+
+/* 카드 */
+main.in{padding-block:18px 8px}
+.count{color:var(--muted);font-size:13px;margin:0 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:16px}
+.hero{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:16px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+.thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;align-self:start}
+.thumb:hover{background:#000;border-radius:10px}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb::after{content:"";position:absolute;right:8px;bottom:8px;width:26px;height:19px;border-radius:5px;background:#000a}
+.thumb::before{content:"";position:absolute;right:16px;bottom:13.5px;z-index:1;border-left:7px solid #fff;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.meta{min-width:0;display:flex;flex-direction:column;gap:7px}
+.row1{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.chip{font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;line-height:1.5}
+.k-n{background:var(--surface2);color:var(--muted);font-weight:500}
+.s-live{background:var(--live-bg);color:var(--live)}
+.s-soon{background:var(--soon-bg);color:var(--soon)}
+.s-today{background:var(--soon);color:#fff}
+.s-end{background:var(--done-bg);color:var(--done)}
+.dd{background:var(--band);color:#fff;font-family:var(--display);font-weight:400;letter-spacing:.02em}
+.dd.soon{background:var(--soon)}
+.card.ended{opacity:.72}
+.card.ended .meta h2 a{text-decoration-style:dashed}
+.tagt{color:var(--muted);font-size:13px}
+.meta h2{margin:0;font-size:18px;line-height:1.35;font-weight:700}
+.meta h2 a{color:var(--ink);text-decoration-color:color-mix(in srgb,var(--ink) 40%,transparent)}
+.meta h2 a:hover{background:var(--link-bg);color:var(--link)}
+.tldr{margin:0;color:var(--ink);font-size:14.5px}
+.sub2{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.tog{align-self:flex-start;margin-top:auto;border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:99px;padding:3px 12px;font-size:12.5px;font-weight:700;cursor:pointer}
+.tog:hover{border-color:var(--ink);color:var(--ink)}
+.detail{border-top:1px solid var(--line);margin-top:14px;padding-top:2px}
+
+.fold{cursor:pointer;user-select:none}
+.car{display:inline-block;width:16px;color:var(--muted);font-size:12px}
+.cat{display:flex;align-items:center;gap:8px;margin:14px 0 2px;font-family:var(--display);font-size:16px;font-weight:400}
+.cat i{font-style:normal;font-family:var(--body);font-weight:700;font-size:11.5px;background:var(--tag);color:var(--tag-ink);border-radius:99px;padding:0 8px}
+.cat:hover .car{color:var(--ink)}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:9px 4px;border-bottom:1px solid var(--line);align-items:start}
+.item .nm{font-weight:700;overflow-wrap:anywhere}
+.item a.nm{justify-self:start;color:var(--ink);text-decoration-color:var(--link)}
+.item a.nm:hover{color:var(--link)}
+.item a.nm sup{color:var(--link);font-size:10px;margin-left:3px;display:inline-block;text-decoration:none}
+.item .dl{grid-column:2;grid-row:1;text-align:right;font-weight:800;background:var(--deal-bg);color:var(--deal-ink);border-radius:6px;padding:0 8px;white-space:nowrap;justify-self:end}
+.item .dt{grid-column:1/3;grid-row:2;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:14px}
+.box{background:var(--surface2);border-radius:10px;padding:10px 13px}
+.box .lb{font-size:12px;font-weight:800;letter-spacing:.03em;color:var(--next);margin-bottom:4px}
+.box.how .lb{color:var(--live)}.box.warn .lb{color:var(--soon)}
+.box ul,.box ol{margin:0;padding-left:18px;font-size:13.5px}
+.box li{margin:2px 0;overflow-wrap:anywhere}
+.links{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.lk{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:4px 11px;font-size:13px}
+.lk:hover{border-color:var(--link)}
+.lk small{color:var(--muted);font-size:11px;text-decoration:none;display:inline-block}
+mark{background:#FFD60A66;color:inherit;border-radius:3px}
+.more{background:none;border:0;color:var(--link);cursor:pointer;padding:6px 0;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{color:var(--muted);font-size:12.5px;padding-block:14px 40px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="band"><div class="in">
+  <div class="kicker"><i></i>정가거부 혜택 리포트</div>
+  <h1>오늘 올라온 <em>혜택</em></h1>
+  <p class="sub">2026-12-04 · 영상 화면 + 자막을 함께 분석했어요</p>
+  <div class="stats" id="stats"></div>
+  <div class="toplinks" id="toplinks"></div>
+</div></div>
+
+<div class="bar"><div class="in">
+  <span class="gl">상태</span><div class="chips" id="stat"></div>
+  <span class="gl">종류</span><div class="chips" id="kinds"></div>
+  <input type="search" id="q" placeholder="업체·상품·키워드 검색">
+  <details class="opts" id="opts"><summary>⚙ 보기 설정 ▾</summary>
+    <div class="optgrid">
+      <div><h3>프리셋</h3><div class="chips" id="presets"></div></div>
+      <div><h3>표시할 항목</h3><div id="secs"></div></div>
+      <div><h3>혜택 개수</h3><div class="chips" id="limits"></div></div>
+      <div><h3>접기</h3><div class="chips" id="folds"></div></div>
+    </div>
+  </details>
+</div></div>
+
+<main class="in"><p class="count" id="count"></p><div id="cards"></div></main>
+<footer class="in">혜택은 쇼핑몰·카드사 사정에 따라 일찍 끝나거나 바뀔 수 있어요. 참여 전에 영상과 이벤트 페이지에서 한 번 더 확인해 주세요. 링크는 제작자의 제휴 링크일 수 있습니다.</footer>
+
+<script>
+const DATA = [{"id": "18F4dDOquOI", "uploaded": "2026-12-03", "kind": "영상", "title": "26년 12월 카드 발급 캐시백 이벤트 총정리 / 이번달 추천 드립니다.", "url": "https://www.youtube.com/watch?v=18F4dDOquOI", "links": [{"label": "정가거부 네이버 카페", "url": "https://cafe.naver.com/wjdrkrjqn", "src": "설명"}, {"label": "오늘의핫딜", "url": "https://influencers.coupang.com/s/wjdrkrjqn", "src": "설명"}, {"label": "정가거부 유튜브 채널 멤버십을 오픈하였습니다.", "url": "https://www.youtube.com/channel/UC1KHW0JH7zToxC2H69axgzw/join", "src": "설명"}], "tldr": "26년 12월 신용·체크카드 발급 캐시백 이벤트 10종 정리", "tag": "카드 발급", "end": "2026-12-31", "groups": [{"category": "신용카드", "items": [{"name": "삼성카드", "deal": "26만원 (현금23만+상품권3만)", "detail": "30만원 이용(~1/31), 연회비 1.5만, VISA 발급 시 이마트 3만"}, {"name": "롯데카드(네이버페이)", "deal": "24만원 네이버페이 포인트", "detail": "30만원 이용(~1/10), 디지로카365 연회비 2만, AMEX+리볼빙"}, {"name": "신한카드(카카오페이)", "deal": "25만원 현금", "detail": "33만원 이용(~1/31), 자막 기준, 화면 미확인"}, {"name": "BC바로카드(페이북)", "deal": "24.5만원 (현금23만+리볼빙1.5만)", "detail": "25만원 이용(~1/31), 케이뱅크 히든카드, 연회비 2.5만"}, {"name": "현대카드", "deal": "23만원 현금", "detail": "30만원 이용(~1/31), ZERO Edition3 할인형, 연회비 1.5만"}, {"name": "KB국민카드", "deal": "23만원 현금", "detail": "25만원 이용(~1/15), KB페이 1만원 이상 포함, 화면 미확인"}, {"name": "하나카드(카드고릴라)", "deal": "21만원 (현금20만+리볼빙1만)", "detail": "간편결제 할부 35만원(~1/31), MOVING ALLDAY 연회비 2만"}, {"name": "NH농협카드", "deal": "13.5만원 현금", "detail": "15만원 이용(~12/15)+1월 NH페이 5만원, 응모 12/10까지"}, {"name": "IBK기업(뱅크샐러드)", "deal": "13만원 (현금12만+IBK계좌1만)", "detail": "20만원 이용(~1/31), K-패스 연회비 2천"}]}, {"category": "체크카드", "items": [{"name": "KB국민 체크(페이코)", "deal": "4.5만 페이코 포인트", "detail": "4.5만원 이용(~1/10), 출금 불가 포인트, 노리2 등"}, {"name": "신한 체크(페이코)", "deal": "2만 페이코 포인트", "detail": "발급 1만P+1만원 이용 5천P+후불교통 5천P"}]}], "target": ["삼성: 2022.1.1 이후 이벤트 미참여자", "현대·국민·롯데·IBK: 최근 1년(IBK 화면은 2년) 미참여자", "신한(신용): 2022년 이후 미참여자", "BC바로: 2021년 이후 미참여자", "하나: 2024년 이후 미참여자", "농협: 2023년 4월 이후 미참여자", "국민 체크: 국민 체크카드 첫 발급자", "신한 체크: 처음 발급자 또는 기존 카드 유효기간 끝난 자"], "how": ["참여 전 고객센터에 대상인지 먼저 문의", "각 앱·홈페이지에서 이벤트 응모(대부분 12/31, 농협 12/10까지)", "지정 브랜드로 카드 발급(삼성·현대 VISA, 롯데 AMEX)", "기한 안에 기준 금액 이상 사용(1/10~1/31, 카드마다 다름)", "필요하면 마케팅 동의·리볼빙 신청·앱카드 등록", "체크카드는 12/31까지 발급하고 1/10까지 이용"], "caution": ["혜택 받고 1년 안에 탈회·해지하면 혜택 환수", "현대: VISA 발급만 대상, 앱카드·애플페이 등록 필요", "롯데: AMEX 발급, 리볼빙 신청 필수(신청만 하고 안 써도 됨)", "롯데: 아정당은 현금 24만이지만 연회비가 1만원 더 비쌈", "국민: 25만원 중 KB페이 1만원 이상 결제 필요", "BC바로: 케이뱅크 계좌가 없으면 발급 불가", "하나: 일시불 말고 간편결제 할부로 35만원 결제", "IBK: 간편결제로 1만원 이상 결제 필요", "농협: 응모 마감이 12/10로 빠름, 1월 NH페이 5만원 추가 이용", "마케팅 동의는 혜택 지급일까지 유지", "청구할인은 카드사에 문의하면 현금으로 받을 수 있음", "국민 체크 페이코 포인트는 출금 불가", "신한 체크: 신용·법인·BC·가족카드는 제외", "신한 신용 33만원 조건은 자막 기준, 화면 미확인"]}, {"id": "UO5FBEuuIO0", "uploaded": "2026-12-03", "kind": "쇼츠", "title": "오뚜기 소스 오늘 괜찮은데요?", "url": "https://www.youtube.com/shorts/UO5FBEuuIO0", "links": [{"label": "정가거부 네이버 카페", "url": "https://cafe.naver.com/wjdrkrjqn", "src": "설명"}, {"label": "오늘의핫딜", "url": "https://influencers.coupang.com/s/wjdrkrjqn", "src": "설명"}, {"label": "정가거부 유튜브 채널 멤버십을 오픈하였습니다.", "url": "https://www.youtube.com/channel/UC1KHW0JH7zToxC2H69axgzw/join", "src": "설명"}, {"label": "팔도 비빔장 시그니처 310g 2개 (₩9,100)", "url": "https://link.coupang.com/re/AFYOUTUBE?pageKey=201242344&ctag=201242344&itemId=28019791782&vendorItemId=94977018617&subparam=YT3-f0L9AzBa2KEi5I6eh88rU6rxDEjrS-m0SCx4BneOlc_htu81fqrjnLo-Cq0g4_l14WEEDR39zoansxnAa5TJoPjbvAv4bCTpq0wrdg", "src": "상품"}], "tldr": "쿠팡 오뚜기 소스·잼·파스타·냉동식품 2개 묶음 할인 모음", "tag": "쿠팡 소스 특가", "end": "", "groups": [{"category": "소스·장류", "items": [{"name": "청정원 돈가스 소스 400g", "deal": "2개 3,180원", "detail": "자막만 언급, 화면 미확인", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=7115489070&ctag=7115489070&itemId=18357137753&vendorItemId=85500955503&subparam=YT3-wk21pbHJxkkaB8umyO93r6M78NQNoPunumEFLsVAUHsP-G2GcU7fwSvSLLvtU9Z2PilXKv066gUtFxNwaEAJEQ-8ABmsCU71NJGXMQ", "ltitle": "청정원 클래식 돈카츠 소스 400g 2개 (₩3,180)"}, {"name": "오뚜기 경양식 돈가스 소스", "deal": "455g 2개 5,080원 · 50%↓", "detail": "정가 10,160원 · 쿠폰 2,890원 · 자막은 '5,80원'", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=6526061741&ctag=6526061741&itemId=17909996993&vendorItemId=85067947346&subparam=YT3-yS7tYPX_VJP_v2VuOUZWysbDrVZY_EIWGZgzDioRYXSGJoBRySkiHwvmYf_XBee9EIDKas5DS03lLA3AtQFtS8cU0oAx9OWvBBNBUA", "ltitle": "오뚜기 경양식 돈까스 소스 455g 2개 (₩5,080)"}, {"name": "오뚜기 돈가스 소스", "deal": "2개 3,880원", "detail": "자막만 언급"}, {"name": "오뚜기 참깨 돈가스 소스", "deal": "470g 2개 4,350원 · 50%↓", "detail": "정가 8,760원 · 쿠폰 2,150원", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=7750928700&ctag=7750928700&itemId=17905187251&vendorItemId=85067936096&subparam=YT3-ZtrzMgymd2QJ8q_KJ89FEpv5dDv9JffUZHuH_835NTeKdQoQR0Cp9mWor6R2aQOLhZ0TPtmsvaxB02fIz8lCyQ-n4f2M-IRe6dSIEQ", "ltitle": "오뚜기 참깨 돈까스 소스 470g 2개 (₩4,350)"}, {"name": "오뚜기 우스타 소스 415g", "deal": "2개 2,450원", "detail": "자막만 언급", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=7136571628&ctag=7136571628&itemId=18146468349&vendorItemId=85296814373&subparam=YT3-6s5qhfW6i43OFssgLDV9NUl5vzQ04vT2T4yqje33y1BazrCbsIDee2jwjxWbC_5cho215YqMHZC_AXjt2psIHXc-C8CxKRY8vRuNlQ", "ltitle": "오뚜기 우스타 소스 415g 2개 (₩2,450)"}, {"name": "오뚜기 허니머스타드 535g", "deal": "1개 3,420원", "detail": "할인율 표시 없음 · 100g당 639원", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=433518&ctag=433518&itemId=95769&vendorItemId=3000044068&subparam=YT3-t81hfH8a9Q1xSITohnk-6VSoFc5Iff1iekCCuKeULrE3VgVup7YgjVJDBtgUgHK-PMaeNOxOK6SmJgzIJWWlXhigdctl5ImzaeNt8w", "ltitle": "오뚜기 허니머스타드 535g 1개 (₩3,420)"}, {"name": "움틀리 저당 초량 450g", "deal": "2개 4,600원", "detail": "자막만 언급 · 상품명 받아쓰기 오류 가능성"}, {"name": "오뚜기 매콤달콤 비빔장", "deal": "500g 2개 5,280원 · 50%↓", "detail": "정가 10,560원 · 쿠폰 4,160원 · 자막 '비빈자'", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=9039188782&ctag=9039188782&itemId=26519769073&vendorItemId=85192754764&subparam=YT3-KNXUCGSmFjW9uBtX6VJiyVBkRrT9Etq2aezTFIHQGHgFRjNQPoOz-ozlym9FR-rRvgvrxmt_oYeh-gSwAxeO_j0F8r9XZg-ml5OLQA", "ltitle": "오뚜기 매콤달콤 비빔장 500g 2개 (₩5,280)"}]}, {"category": "잼·통조림", "items": [{"name": "복음자리 사과버터잼", "deal": "100g 3개 3,870원 · 39%↓", "detail": "정가 6,400원 · 쿠폰 2,530원", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=1801449348&ctag=1801449348&itemId=19096182680&vendorItemId=86216965845&subparam=YT3-DYSMrmW-mzO13mRw28HvYj8W7hhqJdsdHSRy5E9n5pmQA4nX0C2kq3RdpdDyXbeGRc42NGuDHWqSLyzUfNaJJEyYkp823Xe6QSEzUw", "ltitle": "복음자리 바로 짜먹는 사과버터잼 100g 3개 (₩3,870)"}, {"name": "오뚜기 당줄인 딸기잼 290g", "deal": "2개 4,980원", "detail": "자막만 언급"}, {"name": "라이트앤조이 당줄인 청송사과잼", "deal": "290g 2개 4,980원 · 50%↓", "detail": "정가 9,960원", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=7943268125&ctag=7943268125&itemId=23183342658&vendorItemId=90216031795&subparam=YT3-F8CtnwW1PjzHPV6FEcGl6gudyzTKiCFoQynmYS6fY6ftb3382jFhJvhQIx3VK-PM_mpOQt8o91eg8-1PWK7HtLE8Q6fBnLjL3unnwg", "ltitle": "라이트앤조이 당을줄인 청송사과쨈 290g 2개 (₩4,980)"}, {"name": "당을 줄인 자두잼", "deal": "2개 4,980원", "detail": "자막만 언급", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=7637333163&ctag=7637333163&itemId=20283318398&vendorItemId=86818596203&subparam=YT3-9Mn5bQRjLlq1ETYrKMEsqGZsETmzAofaduhOcAxlV8n36EVkgPfARLl1uTjQj16MbpmcYFGWUKOgtR9RQJT-EMW1if2HwkkS-GmUHw", "ltitle": "오뚜기 LIGHT 앤 JOY 당을줄인 김천자두쨈 290g 2개 (₩4,980)"}, {"name": "오뚜기 스위트콘", "deal": "3개 3,870원", "detail": "자막만 언급", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=35160&ctag=35160&itemId=23450167820&vendorItemId=90476934370&subparam=YT3-TIVyUvqro7s31Ap9zX7__uS5-Gd5xgoYqNuXT3qtucgN8QBNGQeoo3xmbkRgfLcS3oj6PEsZXcBAHDTUnQ6_14F-QyI8QZqdUx2pkg", "ltitle": "오뚜기 스위트콘 340g 3개 (₩3,870)"}]}, {"category": "파스타면", "items": [{"name": "데체코 스파게티니 500g", "deal": "2개 5,480원", "detail": "자막만 언급 · 자막 '대체코'", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=20164286&ctag=20164286&itemId=957933899&vendorItemId=85762462794&subparam=YT3-b1trgN2eFUlevXeVOeuKFRZ4T_-dBl-H60yC6z14cRXkzim3FoLE3R4HWXbS4wpt76Pbuv-TCLDrtGJF3-WnIoLYYGo7i5C2V-DeRA", "ltitle": "데체코 스파게티니 500g 2개 (₩5,480)"}, {"name": "데체코 스파게티 500g", "deal": "2개 5,480원 · 54%↓", "detail": "정가 12,000원 · 쿠폰 2,800원"}, {"name": "데체코 스파게티 1kg", "deal": "2개 7,980원", "detail": "자막만 언급"}, {"name": "바릴라 엔젤헤어 500g", "deal": "2개 4,480원 · 55%↓", "detail": "정가 9,960원 · 쿠폰 500원", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=8497681994&ctag=8497681994&itemId=20993574870&vendorItemId=88057924482&subparam=YT3-yd0bsUhM_ofhKh-EyIliw0-VznVqAA35y3-mEOWswZATxHr2mwwH051VgVXTDWtHpL9NWadfs4GQPn6EY14rsYhVmfYu26CUNd4yzQ", "ltitle": "바릴라 엔젤헤어 파스타면 2개 500g (₩4,480)"}]}, {"category": "김치·냉동식품", "items": [{"name": "비비고 썰은배추김치", "deal": "1.8kg 2개 17,800원 · 61%↓", "detail": "정가 45,800원 · 30일 내 와우 최저가", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=111308315&ctag=111308315&itemId=19224589234&vendorItemId=86341251966&subparam=YT3-PfncPqUWJkxPEw4S_9ICbA193-7K6NaQ7jR_ag4pRsD5LQLUexL5-7CgaRwWXeGIiF9AiYq9gdXtFOHRmyiNl4Kyf6TKtY2JZoCf1Q", "ltitle": "비비고 썰은배추김치 1.8kg 2개 (₩17,800)"}, {"name": "롯데 돈가스 300g", "deal": "2개 9,480원", "detail": "자막만 언급"}, {"name": "풀무원 올바른 핫도그", "deal": "75g×7개입×2개 9,980원 · 50%↓", "detail": "냉동 · 자막 '풀무어'"}, {"name": "롯데웰푸드 찰떡 일품 팥빙수", "deal": "240ml 12개 15,000원 · 37%↓", "detail": "정가 24,000원 · 6,000원 할인 · 30일 내 와우 최저가", "link": "https://link.coupang.com/re/AFYOUTUBE?pageKey=7297863414&ctag=7297863414&itemId=18667623518&vendorItemId=80843654895&subparam=YT3-O5hFZANpZuFhDOY5Sig7tgFQYW6CiKBopX5QNnPi8FR5Jwf3RXJ12uHz9sR9w8jg1bg8zB8o5yHHzVoChpJhygAAHfzCKHTGy5qWDQ", "ltitle": "롯데웰푸드 찰떡 일품 팥빙수 (냉동) 240ml 12개입 1개 (₩15,000)"}]}], "target": ["쿠팡 이용자", "소스·잼·파스타 쟁여두려는 사람"], "how": ["영상 왼쪽 쇼핑 태그(스티커) 누르기", "상품 페이지로 이동 후 쿠폰 적용해 구매", "스티커 없으면 정가거부 채널 링크 '정가거부 오늘의 핫딜' 접속"], "caution": ["표시가는 쿠폰할인 적용 기준", "팥빙수 할인은 영상 기준 '13시간 남음' 한정", "가격은 실시간 변동 가능", "자막 중 상당수 상품은 화면 가격 미확인", "허니머스타드는 2개가 아닌 1개 가격", "김치·팥빙수 '와우 최저가'는 와우 회원 기준 표시", "링크는 쿠팡 인플루언서 링크"]}];
+const SECS = ["혜택","대상","신청방법","유의사항","관련 링크"];
+const PRESETS = {
+  "기본": {secs:SECS, limit:8},
+  "혜택만 빠르게": {secs:["혜택"], limit:5},
+  "전부 자세히": {secs:SECS, limit:99},
+  "신청방법 위주": {secs:["신청방법","유의사항","관련 링크"], limit:99}
+};
+const st = {kind:"전체", status:"전체", q:"", secs:new Set(PRESETS["기본"].secs), limit:8, expanded:new Set(), fold:new Set()};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hl = s => { let t = esc(s); if(st.q){ const r = new RegExp("("+esc(st.q).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"); t = t.replace(r,"<mark>$1</mark>"); } return t; };
+const has = s => !st.q || String(s).toLowerCase().includes(st.q.toLowerCase());
+const DOW = ["일","월","화","수","목","금","토"];
+const pd = s => new Date(s+"T00:00:00");
+const fmtEnd = s => { const d = pd(s); return `${d.getMonth()+1}.${d.getDate()}(${DOW[d.getDay()]})`; };
+const fmtUp = s => { if(!s) return ""; const d = pd(s), y = d.getFullYear(); return (y===new Date().getFullYear() ? `${d.getMonth()+1}.${d.getDate()}` : `${String(y).slice(2)}.${d.getMonth()+1}.${d.getDate()}`) + " 업로드"; };
+const dleft = s => { const t = new Date(); t.setHours(0,0,0,0); return Math.round((pd(s) - t)/86400000); };
+
+const SOON_DAYS = 3;  // 마감까지 이 일수 이하면 '마감임박'
+// 상단 통계 · 바로가기
+const nItems = v => v.groups.reduce((a,g)=>a+g.items.length,0);
+$("stats").innerHTML = `영상 <b>${DATA.filter(v=>v.kind==="영상").length}</b> · 쇼츠 <b>${DATA.filter(v=>v.kind==="쇼츠").length}</b> · 정리한 혜택 <b>${DATA.reduce((a,v)=>a+nItems(v),0)}</b>개`
+  + (() => { const soon = DATA.filter(v=>stOf(v).soon).length; return soon ? ` · 🔥 마감임박 <b>${soon}</b>` : ""; })();
+(function(){
+  const all = DATA.flatMap(v => v.links||[]);
+  const hot = all.find(l => /influencers\.coupang\.com/.test(l.url)), cafe = all.find(l => /cafe\.naver\.com\/[^\/?#]+\/?$/.test(l.url));
+  const tl = (cls, lb, t, s, href) => `<a class="tl" href="${esc(href)}" ${href==="./"?"":'target="_blank" rel="noopener"'}><span class="lb ${cls}">${lb}</span><b class="t">${t}</b><small>${s}</small></a>`;
+  $("toplinks").innerHTML = (hot?tl("hot","HOT","정가거부 핫딜 모음","눌러주시면 도움이 됩니다",hot.url):"") + (cafe?tl("cafe","CAFE","정가거부 네이버 카페","카페 바로가기",cafe.url):"") + tl("all","ALL","전체 리포트 목록","날짜별로 모아보기","./");
+})();
+
+function chips(el, items, isOn, onClick){
+  el.innerHTML = ""; items.forEach(([k,label]) => { const b = document.createElement("button"); b.className = "pill"+(isOn(k)?" on":""); b.textContent = label; b.onclick = () => onClick(k); el.appendChild(b); });
+}
+function controls(){
+  const n = k => k==="전체" ? DATA.length : DATA.filter(v=>v.kind===k).length;
+  chips($("kinds"), ["전체","영상","쇼츠"].map(k=>[k,`${k} ${n(k)}`]), k => st.kind===k, k => { st.kind = k; render(); });
+  const ns = k => k==="전체" ? DATA.length : DATA.filter(v=>stOf(v).key===k).length;
+  chips($("stat"), ["전체",...STATUSES].map(k=>[k,`${k} ${ns(k)}`]), k => st.status===k, k => { st.status = k; render(); });
+  chips($("presets"), Object.keys(PRESETS).map(k=>[k,k]), () => false, k => { const p = PRESETS[k]; st.secs = new Set(p.secs); st.limit = p.limit; render(); });
+  chips($("limits"), [[5,"5개"],[8,"8개"],[99,"전체"]], k => st.limit===k, k => { st.limit = k; render(); });
+  chips($("folds"), [["all","전체 접기"],["cat","분류만 접기"],["none","전체 펼치기"]], () => false, k => {
+    st.fold.clear();
+    DATA.forEach((v, vi) => { if(k==="all") st.fold.add("c"+vi); if(k==="cat") v.groups.forEach((g, gi) => st.fold.add(`g${vi}-${gi}`)); });
+    renderCards();
+  });
+  $("secs").innerHTML = SECS.map(s => `<label class="chk"><input type="checkbox" data-s="${s}" ${st.secs.has(s)?"checked":""}> ${s}</label>`).join("");
+  $("secs").querySelectorAll("input").forEach(i => i.onchange = () => { i.checked ? st.secs.add(i.dataset.s) : st.secs.delete(i.dataset.s); render(); });
+}
+const list = (tag, arr) => `<${tag}>${arr.map(x=>`<li>${hl(x)}</li>`).join("")}</${tag}>`;
+
+// 상태: 마감일(end) 기준으로 '보는 시점'의 오늘 날짜와 비교해 계산 (마감일 없으면 '진행 중')
+function stOf(v){
+  if(!v.end) return {key:"진행 중", cls:"s-live", dd:""};
+  const d = dleft(v.end);
+  if(d < 0) return {key:"마감", cls:"s-end", dd:""};
+  if(d === 0) return {key:"오늘 마감", cls:"s-today", dd:"D-DAY", soon:true};
+  if(d <= SOON_DAYS) return {key:"마감임박", cls:"s-soon", dd:"D-"+d, soon:true};
+  return {key:"진행 중", cls:"s-live", dd:"D-"+d};
+}
+const STATUSES = ["진행 중","마감임박","오늘 마감","마감"];
+function stChips(v){
+  const s = stOf(v);
+  return `<span class="chip ${s.cls}">${s.key}</span>${s.dd?`<span class="chip dd ${s.soon?"soon":""}">${s.dd}</span>`:""}`;
+}
+
+function renderCards(){
+  let shown = 0, html = "";
+  DATA.forEach((v, vi) => {
+    if(st.kind!=="전체" && v.kind!==st.kind) return;
+    if(st.status!=="전체" && stOf(v).key!==st.status) return;
+    const titleHit = has(v.title+" "+(v.tag||"")+" "+(v.tldr||""));
+    let body = "";
+    let benCount = 0;
+    if(st.secs.has("혜택")){
+      const lim = st.expanded.has(vi) ? 99 : st.limit;
+      let rendered = 0, hidden = 0;
+      v.groups.forEach((g, gi) => {
+        const its = g.items.map((it, ii) => ({it, ii})).filter(x => titleHit || has(g.category+" "+x.it.name+" "+x.it.deal+" "+x.it.detail));
+        if(!its.length) return;
+        benCount += its.length;
+        const fk = `g${vi}-${gi}`, gf = st.fold.has(fk);
+        body += `<div class="cat fold" data-f="${fk}"><span class="car">${gf?"▸":"▾"}</span>${hl(g.category||"혜택")} <i>${its.length}</i></div>`;
+        if(gf) return;
+        its.forEach(({it, ii}) => {
+          if(rendered >= lim){ hidden++; return; }
+          rendered++;
+          body += `<div class="item">${it.link?`<a class="nm" href="${esc(it.link)}" target="_blank" rel="noopener" title="${esc(it.ltitle||"")}">${hl(it.name)}<sup>↗</sup></a>`:`<span class="nm">${hl(it.name)}</span>`}<span class="dl">${hl(it.deal)}</span>${it.detail?`<span class="dt">${hl(it.detail)}</span>`:""}</div>`;
+        });
+      });
+      if(hidden) body += `<button class="more" data-k="${vi}">+ ${hidden}개 더 보기</button>`;
+    }
+    let boxes = "";
+    const T = (v.target||[]).filter(has), H = (v.how||[]).filter(has), C = (v.caution||[]).filter(has);
+    const box = (key, label, cls, tag, arr) => { const f = st.fold.has(key); return `<div class="box ${cls}"><div class="lb fold" data-f="${key}"><span class="car">${f?"▸":"▾"}</span>${label}</div>${f?"":list(tag,arr)}</div>`; };
+    if(st.secs.has("대상") && T.length) boxes += box(`b${vi}-t`, "대상", "", "ul", T);
+    if(st.secs.has("신청방법") && H.length) boxes += box(`b${vi}-h`, "신청방법·기간", "how", "ol", H);
+    if(st.secs.has("유의사항") && C.length) boxes += box(`b${vi}-c`, "⚠ 유의사항", "warn", "ul", C);
+    if(boxes) body += `<div class="boxes">${boxes}</div>`;
+    if(st.secs.has("관련 링크")){
+      const ls = (v.links||[]).filter(l => titleHit || has(l.label+" "+l.url));
+      if(ls.length) body += `<div class="links">` + ls.map(l => `<a class="lk" href="${esc(l.url)}" target="_blank" rel="noopener">🔗 ${hl(l.label||new URL(l.url).hostname)} <small>${esc(l.src)}</small></a>`).join("") + `</div>`;
+    }
+    if(st.q && !titleHit && !body.replace(/<[^>]*>/g,"").trim()) return;
+    shown++;
+    const cf = st.fold.has("c"+vi), total = nItems(v);
+    const stv = stOf(v);
+    const endTxt = !v.end ? "종료일 미정" : (stv.key==="마감" ? `${fmtEnd(v.end)} 마감` : `~${fmtEnd(v.end)}까지`);
+    const metaBits = [fmtUp(v.uploaded), total?`혜택 ${total}개`:"", endTxt].filter(Boolean).join(" · ");
+    html += `<article class="card ${stv.key==="마감"?"ended":""}"><div class="hero">
+      <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="영상 보기"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/mqdefault.jpg'"></a>
+      <div class="meta">
+        <div class="row1">${stChips(v)}<span class="chip k-n">${v.kind}</span>${v.tag?`<span class="tagt">${hl(v.tag)}</span>`:""}</div>
+        <h2><a href="${esc(v.url)}" target="_blank" rel="noopener">${hl(v.title)}</a></h2>
+        ${v.tldr?`<p class="tldr">${hl(v.tldr)}</p>`:""}
+        <div class="sub2">${metaBits}</div>
+        <button class="tog fold" data-f="c${vi}">${cf?"▾ 상세 펼치기":"▴ 상세 접기"}</button>
+      </div></div>${cf?"":`<div class="detail">${body}</div>`}</article>`;
+  });
+  $("cards").innerHTML = html || `<div class="empty">조건에 맞는 항목이 없습니다.</div>`;
+  $("count").textContent = `${shown}개 영상 표시 중`;
+  $("cards").querySelectorAll(".more").forEach(b => b.onclick = () => { st.expanded.add(Number(b.dataset.k)); render(); });
+  $("cards").querySelectorAll(".fold").forEach(el => el.onclick = () => { const k = el.dataset.f; st.fold.has(k) ? st.fold.delete(k) : st.fold.add(k); renderCards(); });
+}
+function render(){ controls(); renderCards(); }
+$("q").oninput = e => { st.q = e.target.value.trim(); renderCards(); };
+render();
+</script>
+</body>
+</html>
